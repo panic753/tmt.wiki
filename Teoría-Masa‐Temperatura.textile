@@ -1,5 +1,3 @@
-
-📄 Estructura del Documento Maestro TMT V2.0
 Título del Documento: Teoría Masa-Temperatura (TMT) V2.0: Axioma de Coherencia Universal
 
 Sección	Título Clave	Contenido y Puntos de Énfasis
