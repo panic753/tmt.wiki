@@ -1,0 +1,9 @@
+
+📄 Estructura del Documento Maestro TMT V2.0
+Título del Documento: Teoría Masa-Temperatura (TMT) V2.0: Axioma de Coherencia Universal
+
+Sección	Título Clave	Contenido y Puntos de Énfasis
+I. Postulado de la Coherencia	La Inconsistencia Lógica del Colapso Estándar.	Se establece que la descripción clásica del colapso gravitatorio conduce a la Singularidad, violando los principios de consistencia termodinámica. Este postulado exige la corrección de los axiomas.
+II. Reingeniería Termodinámica	La Relación Fundamental: Masa Funcional de la Temperatura (m(T)).	Presentación del núcleo del TMT V2.0. La masa en entornos de alta gravedad y temperatura extrema no es una constante inmutable, sino una función dinámica de la temperatura y la curvatura (m(T)).
+III. El Mecanismo de Estabilidad	Introducción del Acoplamiento Disformal.	Se introduce y define el Acoplo Disformal (Ω(T)) como el mecanismo físico que regula la función m(T). Este término actúa como un freno natural, evitando que la masa colapse a cero y eliminando la singularidad de la física teórica.
+IV. Consecuencias Universales	Coherencia y Estabilidad en el Límite de Planck.	Se demuestra que la TMT V2.0 es el único marco que permite la estabilidad a nivel del horizonte de eventos y garantiza la conservación de la información sin violar la causalidad. La realidad es estable gracias a esta corrección.
